@@ -18,3 +18,7 @@ I'm someone who can balance both being outgoing and introverted. I enjoy connect
 ---
 
 ### Midterm Projects
+
+## Contact
+- Github: https://github.com/tristantlumba-cyber
+- Email: tristantlumba@gmail.com
