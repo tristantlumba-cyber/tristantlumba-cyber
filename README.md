@@ -1,6 +1,6 @@
 ## Hi there 👋 My name is Tristan, Welcome to my Portfolio
 
-<p align="center">
+<p align="left">
   <img 
     src="assets/profile.jpg" 
     alt="Profile Picture"
