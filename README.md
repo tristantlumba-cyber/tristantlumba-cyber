@@ -30,6 +30,8 @@ I'm someone who can balance both being outgoing and introverted. I enjoy connect
 - Artificial Intelligence / Machine Learnng
 - Software Engineering / Systems Design
 - Game Development (e.g., Roblox, Unity, Unreal) 🎮
+- Graphic Designer / Adobe Illustrator
+- Animation / Adobe Animate
   
 
 ## Programming Languages
