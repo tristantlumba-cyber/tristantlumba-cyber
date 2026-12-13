@@ -1,4 +1,4 @@
-## Hi there 👋 My name is Tristan Lumba
+## Hi there 👋 My name is Tristan 
 
 <p align="left">
   <img 
