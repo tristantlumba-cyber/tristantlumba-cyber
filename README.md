@@ -1,5 +1,16 @@
 ## Hi there 👋 My name is Tristan, Welcome to my Portfolio
 
+<p align="left">
+  <img 
+    src="assets/profile.jpg" 
+    alt="Profile Picture"
+    width="180"
+    height="180"
+    style="border-radius: 50%; object-fit: cover;"
+  />
+</p>
+
+
 ## 🌟 About Me
 
 
