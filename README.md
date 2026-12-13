@@ -2,7 +2,7 @@
 
 <p align="left">
   <img 
-    src="assets/profile.jpg" 
+    src="/profile.jpg" 
     alt="Profile Picture"
     width="180"
     height="180"
