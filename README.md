@@ -39,8 +39,8 @@ I'm someone who can balance both being outgoing and introverted. I enjoy connect
 
 ## 🌟 My Projects
 
-- 📁 Midterm Lab Task 1 - [Lab task 1](PASTE_YOUR_TASK_1_LINK_HERE)
-- 📁 Midterm Lab Task 2 - [Lab task 2](PASTE_YOUR_TASK_2_LINK_HERE)
+- 📁 Midterm Lab Task 1 - [Lab Task 1](./Midterm-Lab-Task-1/)
+- 📁 Midterm Lab Task 2 - [Lab Task 2](./Midterm-Lab-Task-2/)
 
 ## Contact
 - Github: https://github.com/tristantlumba-cyber
