@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 My name is Tristan, Welcome to my Portfolio
 
 ## 🌟 About Me
 
