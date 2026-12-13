@@ -29,7 +29,7 @@ I'm someone who can balance both being outgoing and introverted. I enjoy connect
 
 ---
 
-### Midterm Projects
+### My Projects
 
 ## Contact
 - Github: https://github.com/tristantlumba-cyber
