@@ -1,4 +1,4 @@
-## Hi there 👋 My name is Tristan, Welcome to my Portfolio
+## Hi there 👋 My name is Tristan Lumba
 
 <p align="left">
   <img 
@@ -10,6 +10,7 @@
   />
 </p>
 
+# Welcome to my Portfolio!
 
 
 ## 🌟 About Me
