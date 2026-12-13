@@ -1,7 +1,7 @@
 ## Hi there 👋 My name is Tristan, Welcome to my Portfolio
 
 <p align="left">
-  ![image alt](https://github.com/tristantlumba-cyber/tristantlumba-cyber/blob/d24099d5abedfacb767973b89ebcc37a39a512d4/profile.jpg) 
+  <img 
     src="assets/profile.jpg" 
     alt="Profile Picture"
     width="180"
@@ -9,6 +9,7 @@
     style="border-radius: 50%; object-fit: cover;"
   />
 </p>
+
 
 
 ## 🌟 About Me
