@@ -38,14 +38,45 @@ I'm someone who can balance both being outgoing and introverted. I enjoy connect
 - Java ☕
 
 ---
+## 🎓  My Projects
 
-## 🌟 My Projects
+### ITE 105 — Java Laboratory Tasks
 
-### ITE 105
-
-- 📁 Midterm Lab Tasks 1 - [Lab Task 1](./Midterm-Lab-Task-1/)
-- 📁 Midterm Lab Task 2 - [Lab Task 2](./Midterm-Lab-Task-2/)
-
+<table>
+  <tr>
+    <th>Term</th>
+    <th>Task</th>
+    <th>Topic</th>
+    <th>Link</th>
+  </tr>
+  <tr>
+    <td rowspan="4">Midterm</td>
+    <td>Lab Task 1</td>
+    <td>2D Array Operations</td>
+    <td><a href="YOUR-LINK-HERE">View File</a></td>
+  </tr>
+  <tr>
+    <td>Lab Task 2</td>
+    <td>3D Array Processing</td>
+    <td><a href="YOUR-LINK-HERE">View File</a></td>
+  </tr>
+  <tr>
+    <td>Lab Task 3</td>
+    <td>Java Methods</td>
+    <td><a href="YOUR-LINK-HERE">View File</a></td>
+  </tr>
+  <tr>
+    <td>Lab Task 4</td>
+    <td>Methods inside a Package &amp; Recursion</td>
+    <td><a href="YOUR-LINK-HERE">View File</a></td>
+  </tr>
+  <tr>
+    <td>Finals</td>
+    <td><i>Coming Soon</i></td>
+    <td><i>In Progress</i></td>
+    <td><a href="YOUR-FOLDER-LINK-HERE">View Folder</a></td>
+  </tr>
+</table>
 
 
 ## Contact
