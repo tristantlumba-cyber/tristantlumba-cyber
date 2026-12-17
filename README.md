@@ -38,45 +38,17 @@ I'm someone who can balance both being outgoing and introverted. I enjoy connect
 - Java ☕
 
 ---
-## 🎓  My Projects
+## 🎓  My Projects 
 
 ### ITE 105 — Java Laboratory Tasks
 
-<table>
-  <tr>
-    <th>Term</th>
-    <th>Task</th>
-    <th>Topic</th>
-    <th>Link</th>
-  </tr>
-  <tr>
-    <td rowspan="4">Midterm</td>
-    <td>Lab Task 1</td>
-    <td>2D Array Operations</td>
-    <td><a href="YOUR-LINK-HERE">View File</a></td>
-  </tr>
-  <tr>
-    <td>Lab Task 2</td>
-    <td>3D Array Processing</td>
-    <td><a href="YOUR-LINK-HERE">View File</a></td>
-  </tr>
-  <tr>
-    <td>Lab Task 3</td>
-    <td>Java Methods</td>
-    <td><a href="YOUR-LINK-HERE">View File</a></td>
-  </tr>
-  <tr>
-    <td>Lab Task 4</td>
-    <td>Methods inside a Package &amp; Recursion</td>
-    <td><a href="YOUR-LINK-HERE">View File</a></td>
-  </tr>
-  <tr>
-    <td>Finals</td>
-    <td><i>Coming Soon</i></td>
-    <td><i>In Progress</i></td>
-    <td><a href="YOUR-FOLDER-LINK-HERE">View Folder</a></td>
-  </tr>
-</table>
+| Term | Task | Topic | Link |
+|---|---|---|---|
+| Midterm | Lab Task 1 | 2D Array Operations | [View File](Midterm/Lab-Task-1.java) |
+| Midterm | Lab Task 2 | 3D Array Processing | [View File](Midterm/Lab-Task-2.java) |
+| Midterm | Lab Task 3 | Java Methods | [View File](Midterm/Lab-Task-3.java) |
+| Midterm | Lab Task 4 | Methods inside a Package & Recursion | [View File](Midterm/Lab-Task-4.java) |
+| Finals | Coming Soon | In Progress | [View Folder](Finals/) |
 
 
 ## Contact
