@@ -43,7 +43,7 @@ I'm someone who can balance both being outgoing and introverted. I enjoy connect
 
 ### ITE 105
 
-- 📁 Midterm Lab Task 1 - [Lab Task 1](./Midterm-Lab-Task-1/)
+- 📁 Midterm Lab Tasks  - [Lab Task ](./Midterm-Lab-Tasks-/)
 - 📁 Midterm Lab Task 2 - [Lab Task 2](./Midterm-Lab-Task-2/)
 
 ## Contact
