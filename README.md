@@ -56,7 +56,7 @@ I'm someone who can balance both being outgoing and introverted. I enjoy connect
     <td>Lab Task 1</td>
     <td>2D Array Operations</td>
     <td>
-      <a href="PASTE_LAB_TASK_1_LINK_HERE">
+      <a href="Midterm Lab Task 2. Using 2 Dimensional Array.pdf">
         View File
       </a>
     </td>
