@@ -76,7 +76,7 @@ I'm someone who can balance both being outgoing and introverted. I enjoy connect
     <td>Lab Task 3</td>
     <td>Java Methods</td>
     <td>
-      <a href="PASTE_LAB_TASK_3_LINK_HERE">
+      <a href="Lab Task 3.pdf">
         View File
       </a>
     </td>
