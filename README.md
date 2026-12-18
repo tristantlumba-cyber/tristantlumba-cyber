@@ -54,7 +54,7 @@ I'm someone who can balance both being outgoing and introverted. I enjoy connect
   <tr>
     <td rowspan="4">Midterm</td>
     <td>Lab Task 1</td>
-    <td>2D Array Operations</td>
+    <td>2 Dimensional Array</td>
     <td>
       <a href="Midterm Lab Task 2. Using 2 Dimensional Array.pdf">
         View File
