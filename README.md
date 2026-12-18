@@ -39,7 +39,7 @@ I'm someone who can balance both being outgoing and introverted. I enjoy connect
 
 ---
 
-<h2> 🎓 My Projects Done</h2>
+<h2> 🎓 My Projects</h2>
 
 <h3> ITE 105 — Java Laboratory Tasks</h3>
 
